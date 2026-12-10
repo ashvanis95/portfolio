@@ -1,0 +1,22 @@
+{
+  "name": "Ashvani Singh \u2014 Portfolio",
+  "short_name": "Ashvani Singh",
+  "description": "Full Stack Developer in Noida, India with 5+ years of experience in React.js, TypeScript, Python, FastAPI, Generative AI and AWS.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#080b12",
+  "theme_color": "#080b12",
+  "icons": [
+    {
+      "src": "images/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "images/og.png",
+      "sizes": "1200x630",
+      "type": "image/png"
+    }
+  ]
+}
